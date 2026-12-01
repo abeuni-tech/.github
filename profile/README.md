@@ -49,7 +49,7 @@ Se você é **dev, designer, pessoa de dados ou produto** e quer usar suas habil
 
 - 🌐 Conheça a Abeuni: **[abeuni.org.br](https://www.abeuni.org.br)**
 - 💬 Fale com a gente: **captacao@abeuni.org.br**
-- 🤝 Empresa ou parceir@? **[abeuni-parcerias.pages.dev](https://abeuni-parcerias.pages.dev/)**
+- 🤝 Empresa ou parceir@? **[[abeuni-parcerias.pages.dev](https://abeuni-parcerias.pages.dev/)](http://parcerias.abeuni.org.br/)**
 
 Toda ajuda conta. 💛
 
